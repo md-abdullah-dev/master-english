@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Master English কুইজ — MCQ ব্যাখ্যাসহ</title>
+<meta name="description" content="Master English (First Half)-এর অধ্যায়ের ক্রমে ইংরেজি ব্যাকরণের MCQ ব্যাখ্যাসহ — অনুশীলন, মডেল টেস্ট, মুখস্থ কার্ড, দৈনিক চ্যালেঞ্জ।">
+<meta name="theme-color" content="#0b1026">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Baloo+Da+2:wght@600;700;800&family=Noto+Sans+Bengali:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;min-height:100vh;color:#fff;overflow-x:hidden;background:#070b1d}
+.aurora{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.aurora::before,.aurora::after{content:"";position:absolute;width:75vmax;height:75vmax;border-radius:50%;filter:blur(90px);opacity:.5}
+.aurora::before{background:radial-gradient(circle,#0d9488,transparent 65%);top:-28vmax;left:-18vmax;animation:drift 16s ease-in-out infinite alternate}
+.aurora::after{background:radial-gradient(circle,#7c3aed,transparent 65%);bottom:-30vmax;right:-16vmax;animation:drift 20s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(9vmax,6vmax) scale(1.15)}}
+.wrap{position:relative;z-index:1;max-width:920px;margin:0 auto;padding:16px 12px 40px}
+.hero{text-align:center;border-radius:28px;padding:28px 16px 22px;margin-bottom:14px;position:relative;overflow:hidden;
+ background:linear-gradient(150deg,rgba(4,47,46,.94),rgba(13,84,110,.92) 55%,rgba(76,29,149,.92));
+ border:1px solid rgba(245,214,123,.5);box-shadow:0 26px 56px rgba(0,0,0,.65)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.14) 48%,transparent 62%);
+ animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(-120%)}55%,100%{transform:translateX(120%)}}
+.prembadge{display:inline-block;letter-spacing:3px;font-size:11px;font-weight:800;color:#1c1607;
+ background:linear-gradient(95deg,#b8860b,#f9e7b2,#d4af37);padding:5px 15px 5px 18px;border-radius:999px;margin-bottom:8px}
+.hero h1{font-family:"Baloo Da 2",sans-serif;font-size:clamp(28px,7vw,44px);line-height:1.25;
+ background:linear-gradient(95deg,#fff,#99f6e4 42%,#f5d67b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:15.5px;opacity:.95}
+.pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:13px}
+.pill{background:rgba(255,255,255,.12);border:1px solid rgba(245,214,123,.5);border-radius:999px;padding:6px 14px;
+ font-family:"Noto Sans Bengali",sans-serif;font-weight:800;font-variant-numeric:tabular-nums;font-size:14px}
+.card{background:linear-gradient(165deg,rgba(255,255,255,.10),rgba(255,255,255,.03));backdrop-filter:blur(16px);
+ border:1px solid rgba(153,246,228,.38);border-radius:22px;padding:14px;margin-bottom:11px;box-shadow:0 24px 50px rgba(0,0,0,.6)}
+.card h2{font-family:"Baloo Da 2",sans-serif;font-size:19px;margin-bottom:10px}
+.modes{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.mode{border:1.5px solid rgba(153,246,228,.42);background:rgba(255,255,255,.06);color:#fff;border-radius:19px;
+ padding:11px 4px;cursor:pointer;font-family:inherit;text-align:center;transition:all .18s}
+.mode:hover{transform:translateY(-3px);background:rgba(45,212,191,.16)}
+.mode.on{border-color:#f5d67b;background:linear-gradient(160deg,rgba(212,175,55,.3),rgba(13,148,136,.35));
+ box-shadow:0 14px 32px rgba(212,175,55,.3)}
+.mode .emo{font-size:23px;display:block;margin-bottom:3px}
+.mode b{font-size:13.5px;display:block;line-height:1.3}
+.mode small{opacity:.85;font-size:10.5px;line-height:1.35;display:block;margin-top:2px}
+.chgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;max-height:46vh;overflow:auto;padding:3px}
+@media(min-width:680px){.chgrid{grid-template-columns:repeat(4,1fr)}}
+.chcard{border:1.5px solid rgba(153,246,228,.38);background:rgba(255,255,255,.06);color:#fff;border-radius:16px;
+ padding:9px 10px;cursor:pointer;font-family:inherit;text-align:left;transition:all .16s;position:relative}
+.chcard:hover{transform:translateY(-2px);background:rgba(45,212,191,.15)}
+.chcard.on{border-color:#f5d67b;background:linear-gradient(160deg,rgba(212,175,55,.28),rgba(13,148,136,.32))}
+.chcard .no{font-family:"Noto Sans Bengali",sans-serif;font-weight:900;color:#f5d67b;font-size:13px}
+.chcard .nm{font-weight:700;font-size:13.5px;line-height:1.4;display:block;margin:2px 0}
+.chcard .ct{font-size:11.5px;opacity:.85;font-family:"Noto Sans Bengali",sans-serif;font-weight:700}
+.chcard .bar{height:6px;border-radius:99px;background:rgba(255,255,255,.14);margin-top:8px;overflow:hidden}
+.chcard .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#22c55e,#f5d67b)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid rgba(153,246,228,.48);background:rgba(255,255,255,.07);color:#fff;border-radius:999px;
+ padding:7px 13px;font-size:13.5px;cursor:pointer;font-family:"Noto Sans Bengali",sans-serif;font-weight:800;transition:all .15s}
+.chip:hover{transform:translateY(-2px)}
+.chip.on{background:linear-gradient(95deg,#0d9488,#7c3aed);border-color:#f5d67b}
+.searchbox{width:100%;border:1.5px solid rgba(153,246,228,.48);border-radius:13px;background:rgba(255,255,255,.08);
+ color:#fff;padding:11px 14px;font-size:15px;font-family:inherit;margin-bottom:10px}
+.btn{width:100%;border:none;border-radius:19px;padding:17px;font-size:19px;font-weight:800;font-family:inherit;cursor:pointer;
+ color:#1c1607;background:linear-gradient(95deg,#b8860b,#f9e7b2,#d4af37);box-shadow:0 18px 40px rgba(212,175,55,.42);
+ animation:pulse 2.2s ease-in-out infinite;transition:all .15s}
+@keyframes pulse{50%{box-shadow:0 18px 48px rgba(212,175,55,.65)}}
+.btn:active{transform:scale(.98)}
+.btn.secondary{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(153,246,228,.48);
+ font-size:15.5px;padding:13px;box-shadow:none;animation:none}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hidden{display:none!important}
+.msg{text-align:center;font-size:15.5px;margin-top:10px;line-height:1.65}
+.topbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.scorebox{background:rgba(255,255,255,.09);border:1px solid rgba(153,246,228,.42);border-radius:13px;padding:7px 14px;
+ font-family:"Noto Sans Bengali",sans-serif;font-weight:800;font-variant-numeric:tabular-nums}
+.progress{height:11px;border-radius:99px;background:rgba(255,255,255,.13);overflow:hidden;margin-bottom:14px}
+.progress i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#0d9488,#7c3aed,#f5d67b);
+ transition:width .45s cubic-bezier(.3,1.2,.4,1)}
+.qcard{animation:qin .45s cubic-bezier(.3,1.3,.4,1)}
+@keyframes qin{from{opacity:0;transform:translateX(46px) rotateY(7deg)}to{opacity:1;transform:none}}
+.qtag{display:inline-block;background:rgba(245,214,123,.18);border:1px solid rgba(245,214,123,.55);color:#f9e7b2;
+ border-radius:999px;padding:4px 13px;font-size:13px;font-weight:700;margin:0 6px 10px 0}
+.qtag.src{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.5);color:#bae6fd}
+.qtag.page{background:rgba(45,212,191,.14);border-color:rgba(45,212,191,.5);color:#99f6e4}
+.qtext{font-size:20px;font-weight:700;line-height:1.65;margin-bottom:16px}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:1.5px solid rgba(153,246,228,.42);
+ background:rgba(255,255,255,.07);color:#fff;border-radius:16px;padding:15px 16px;font-size:17px;font-weight:600;
+ font-family:inherit;cursor:pointer;margin-bottom:10px;transition:all .16s}
+.opt:hover{background:rgba(45,212,191,.18);transform:translateX(5px)}
+.opt .key{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+ background:linear-gradient(150deg,#0d9488,#7c3aed);font-weight:900;font-family:"Noto Sans Bengali",sans-serif}
+.opt.right{background:rgba(34,197,94,.35);border-color:#22c55e}
+.opt.right .key{background:#22c55e}
+.opt.wrong{background:rgba(239,68,68,.35);border-color:#ef4444;animation:shake .42s}
+.opt.wrong .key{background:#ef4444}
+.opt:disabled{cursor:default}
+@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.explbox{display:none;text-align:left;background:rgba(56,189,248,.13);border:1.5px solid rgba(56,189,248,.5);
+ border-radius:15px;padding:13px 15px;margin:0 0 12px;line-height:1.65;font-size:15.5px}
+.explbox.show{display:block;animation:qin .4s ease}
+.explbox b{color:#7dd3fc}
+.feedback{min-height:30px;text-align:center;font-weight:800;font-size:16.5px;margin:6px 0 12px;line-height:1.55}
+.flash{perspective:1200px;cursor:pointer}
+.flashinner{position:relative;min-height:300px;transition:transform .65s cubic-bezier(.3,1.2,.4,1);transform-style:preserve-3d}
+.flash.flipped .flashinner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;padding:26px 20px;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;overflow:auto}
+.face.front{background:linear-gradient(160deg,rgba(13,148,136,.5),rgba(4,47,46,.88));border:1.5px solid rgba(153,246,228,.55)}
+.face.back{background:linear-gradient(160deg,rgba(22,163,74,.5),rgba(5,46,22,.9));border:1.5px solid rgba(74,222,128,.6);
+ transform:rotateY(180deg)}
+.face .big{font-size:21px;font-weight:700;line-height:1.65}
+.face .ans{font-size:27px;font-weight:900;color:#bbf7d0;font-family:"Baloo Da 2",sans-serif}
+.face small{opacity:.85}
+.resgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.resbox{background:rgba(255,255,255,.08);border:1px solid rgba(153,246,228,.38);border-radius:17px;padding:15px 6px;text-align:center}
+.resbox .n{font-family:"Noto Sans Bengali",sans-serif;font-weight:900;font-size:27px;color:#f5d67b}
+.resbox .l{font-size:13px;opacity:.88}
+.ring{width:158px;height:158px;margin:4px auto;border-radius:50%;display:flex;align-items:center;justify-content:center;
+ font-family:"Noto Sans Bengali",sans-serif;font-weight:900;font-size:36px;color:#f9e7b2}
+.review{max-height:44vh;overflow:auto;text-align:left}
+.revitem{border:1px solid rgba(153,246,228,.32);border-radius:15px;padding:13px 15px;margin-bottom:9px;
+ background:rgba(255,255,255,.05);line-height:1.6;font-size:15px}
+.revitem b{color:#f9e7b2}
+.revitem .ok{color:#4ade80;font-weight:800}
+.revitem .no{color:#f87171;font-weight:800}
+.confetti{position:fixed;top:-14px;z-index:80;pointer-events:none;border-radius:3px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(108vh) rotate(720deg);opacity:.85}}
+footer{text-align:center;opacity:.72;font-size:13px;position:relative;z-index:1;line-height:1.7}
+@media(max-width:640px){
+ .wrap{padding:10px 7px 28px}.hero{padding:20px 10px 16px;border-radius:22px}
+ .card{padding:13px;border-radius:19px}.qtext{font-size:18.5px}
+ .opt{padding:14px;font-size:16px}.btn{padding:15px;font-size:17px}
+ .scorebox{padding:5px 10px;font-size:13.5px}
+}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f766e">
+<link rel="apple-touch-icon" href="icon-192.png">
+</head><body>
+<div class="aurora"></div>
+<div class="wrap">
+ <div class="hero">
+  <div><span class="prembadge">★ ENGLISH GRAMMAR ★</span></div>
+  <h1>🔤 Master English কুইজ</h1>
+  <p>অধ্যায় ধরে ধরে ইংরেজি ব্যাকরণের MCQ ব্যাখ্যাসহ মুখস্থ করো, মডেল টেস্ট দাও!</p>
+  <div class="pills">
+   <span class="pill" id="totalPill">❓ MCQ লোড হচ্ছে…</span><span class="pill" id="chapterPill">📚 অধ্যায় লোড হচ্ছে…</span>
+   <span class="pill">💡 ব্যাখ্যাসহ</span><span class="pill" id="masteryPill">🎯 আয়ত্ত ০%</span><span class="pill" id="streakPill">🔥 ধারাবাহিক ০ দিন</span>
+  </div>
+ </div>
+
+ <div id="loading" class="card" style="text-align:center">
+  <h2>⏳ প্রশ্ন লোড হচ্ছে…</h2>
+  <div class="progress"><i id="loadBar" style="width:0%"></i></div>
+  <p class="msg" id="loadMsg">অধ্যায় অনুযায়ী প্রশ্ন নামানো হচ্ছে, একটু অপেক্ষা করো…</p>
+  <button class="btn secondary hidden" id="loadRetry" style="margin-top:12px">🔄 আবার চেষ্টা করো</button>
+ </div>
+
+ <div id="home" class="hidden">
+  <div class="card"><h2>🎮 মোড বাছাই করো</h2><div class="modes" id="modeGrid"></div></div>
+  <div class="card">
+   <h2>📚 অধ্যায় বাছাই করো <small style="font-size:13px;opacity:.8">(একটা বা সব)</small></h2>
+   <div class="chips" style="margin-bottom:10px">
+    <button class="chip" id="allChBtn">🌟 সব অধ্যায়</button>
+    <button class="chip" id="wrongBtn">❌ ভুলের খাতা</button>
+    <button class="chip" id="bookmarkBtn2">⭐ বুকমার্ক</button>
+    <button class="chip" id="weakBtn">🎯 দুর্বল অধ্যায়</button>
+   </div>
+   <input id="chSearch" class="searchbox" type="text" placeholder="🔍 অধ্যায় খুঁজো… (যেমন: Noun, Tense, Preposition)">
+   <div class="chgrid" id="chGrid"></div>
+  </div>
+  <div class="card"><h2>🔢 কয়টা প্রশ্ন?</h2><div class="chips" id="countChips"></div>
+   <p class="msg" id="homeMsg"></p></div>
+  <button class="btn" id="startBtn">▶️ শুরু করো</button>
+ </div>
+
+ <div id="quiz" class="hidden">
+  <div class="card">
+   <div class="topbar">
+    <span class="scorebox" id="qCount">১/১০</span>
+    <span class="scorebox" id="scoreBox">⭐ <span id="qScore">০</span></span>
+    <span class="scorebox" id="rightBox">✅ <span id="qRight">০</span></span>
+    <span class="scorebox" id="streakBox">🔥 <span id="qStreak">০</span></span>
+    <span class="scorebox" id="qTimer">⏱️ ০:০০</span>
+    <button class="scorebox" id="bookmarkBtn" style="cursor:pointer;font-family:inherit;color:#fff">☆ বুকমার্ক</button>
+   </div>
+   <div class="progress"><i id="qBar" style="width:0%"></i></div>
+   <div class="qcard" id="qCard">
+    <span class="qtag" id="qTag"></span><span class="qtag src hidden" id="qSrc"></span><span class="qtag page hidden" id="qPage"></span>
+    <div class="qtext" id="qText"></div>
+    <div id="qOpts"></div>
+   </div>
+   <div class="feedback" id="feedback"></div>
+   <div class="explbox" id="explBox"></div>
+   <div class="row">
+    <button class="btn secondary" id="quitBtn">🏠 হোম</button>
+    <button class="btn secondary hidden" id="nextBtn">পরের প্রশ্ন ➜</button>
+   </div>
+  </div>
+ </div>
+
+ <div id="flash" class="hidden">
+  <div class="card">
+   <div class="topbar">
+    <span class="scorebox" id="fCount">১/১০</span>
+    <span class="scorebox">🧠 জানি <span id="fKnow">০</span></span>
+    <span class="scorebox">🔁 আবার <span id="fAgain">০</span></span>
+   </div>
+   <div class="progress"><i id="fBar" style="width:0%"></i></div>
+   <div class="flash" id="flashCard"><div class="flashinner">
+    <div class="face front"><span class="qtag" id="fTag"></span>
+     <div class="big" id="fQ"></div><small id="fSrc"></small><small>👆 কার্ডে ট্যাপ করলে উত্তর দেখবে</small></div>
+    <div class="face back"><small>সঠিক উত্তর</small>
+     <div class="ans" id="fA"></div><div class="big" id="fOpts" style="font-size:15.5px"></div><div id="fExpl" style="font-size:14.5px;line-height:1.6;color:#bae6fd"></div></div>
+   </div></div>
+   <div class="row" style="margin-top:14px">
+    <button class="btn secondary" id="fAgainBtn">🔁 জানি না, আবার দেখাও</button>
+    <button class="btn" id="fKnowBtn" style="animation:none">✅ মুখস্থ হয়েছে</button>
+   </div>
+   <button class="btn secondary" id="fQuitBtn" style="margin-top:10px">🏠 হোম</button>
+  </div>
+ </div>
+
+ <div id="result" class="hidden">
+  <div class="card" style="text-align:center">
+   <div class="ring" id="resRing">০%</div>
+   <h2 id="resTitle" style="font-size:25px">ফলাফল</h2>
+   <div class="resgrid">
+    <div class="resbox"><div class="n" id="resRight">০</div><div class="l">✅ সঠিক</div></div>
+    <div class="resbox"><div class="n" id="resWrong">০</div><div class="l">❌ ভুল</div></div>
+    <div class="resbox"><div class="n" id="resTime">০:০০</div><div class="l">⏱️ সময়</div></div>
+   </div>
+   <p class="msg" id="resMsg"></p>
+   <div class="review" id="reviewBox"></div>
+   <div class="row" style="margin-top:13px">
+    <button class="btn" id="againBtn" style="animation:none">🔄 আবার খেলো</button>
+    <button class="btn secondary" id="resHomeBtn">🏠 হোম</button>
+   </div>
+   <button class="btn secondary hidden" id="retryWrongBtn" style="margin-top:10px">❌ শুধু ভুলগুলো আবার দাও</button>
+   <button class="btn secondary" id="shareBtn" style="margin-top:10px">📤 ফলাফল শেয়ার করো</button>
+  </div>
+ </div>
+ <footer>Master English কুইজ • মোঃ আব্দুল্লাহ<br>অধ্যায়ের ক্রম Master English (First Half) অনুসরণে; ব্যাখ্যাগুলো এই অ্যাপের জন্য নিজের ভাষায় লেখা।</footer>
+</div>
+<script>
+(function(){
+"use strict";
+var BN='০১২৩৪৫৬৭৮৯',KEYS='কখগঘঙচছজ';
+function bn(n){var s=String(n);if(/^\d+$/.test(s)&&s.length>3)s=s.replace(/\B(?=(\d{3})+(?!\d))/g,',');
+ return s.replace(/\d/g,function(d){return BN[+d];});}
+function bnDec(n){return String(n).replace('-','−').replace(/\d/g,function(d){return BN[+d];});}
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+var CHAPTERS=[],QUESTIONS=[],BY_CHAPTER={},loaded=false;
+
+function loadProg(){try{return JSON.parse(localStorage.getItem('masterEnglishQuizProg')||'{}');}catch(e){return{};}}
+var prog=loadProg();
+if(!prog.mastered)prog.mastered={};
+if(!prog.wrong)prog.wrong={};
+if(!prog.bookmarks)prog.bookmarks={};
+if(!prog.days)prog.days={};
+function saveProg(){try{localStorage.setItem('masterEnglishQuizProg',JSON.stringify(prog));}catch(e){}}
+(function(){var t=new Date();
+ prog.days[t.getFullYear()+'-'+(t.getMonth()+1)+'-'+t.getDate()]=1;saveProg();})();
+function studyStreak(){var s=0,d=new Date();
+ while(prog.days[d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()]){s++;d.setDate(d.getDate()-1);}
+ return s;}
+function masteredCount(){return QUESTIONS.filter(function(q){return prog.mastered[q.id];}).length;}
+function masteryPct(){return QUESTIONS.length?Math.round(masteredCount()/QUESTIONS.length*100):0;}
+function chapterMastered(file){
+ var list=BY_CHAPTER[file]||[];
+ return list.filter(function(q){return prog.mastered[q.id];}).length;
+}
+
+/* ===== ডেটা লোড: chapters.json -> সব chapter ফাইল parallel ===== */
+function loadData(){
+ if(window.__EMBEDDED__){
+  CHAPTERS=window.__EMBEDDED__.chapters||[];
+  QUESTIONS=[];BY_CHAPTER={};
+  CHAPTERS.forEach(function(ch){
+   var items=window.__EMBEDDED__.data[ch.file]||[];
+   items.forEach(function(q){q.chapter=q.chapter||ch.name;});
+   QUESTIONS=QUESTIONS.concat(items);
+   BY_CHAPTER[ch.file]=items;
+  });
+  loaded=true;
+  $('loading').classList.add('hidden');
+  renderHome();show('home');
+  return;
+ }
+ $('loadRetry').classList.add('hidden');
+ $('loadBar').style.width='0%';
+ $('loadMsg').textContent='অধ্যায় অনুযায়ী প্রশ্ন নামানো হচ্ছে, একটু অপেক্ষা করো…';
+ fetch('data/chapters.json').then(function(r){
+  if(!r.ok)throw new Error('chapters.json '+r.status);
+  return r.json();
+ }).then(function(index){
+  CHAPTERS=index.chapters||[];
+  if(!CHAPTERS.length){QUESTIONS=[];BY_CHAPTER={};loaded=true;
+   $('loading').classList.add('hidden');renderHome();show('home');return;}
+  var done=0,got=0;
+  var jobs=CHAPTERS.map(function(ch){
+   return fetch(ch.file).then(function(r){
+    if(!r.ok)throw new Error(ch.file+' '+r.status);
+    return r.json();
+   }).then(function(items){
+    items.forEach(function(q){q.chapter=q.chapter||ch.name;});
+    done++;got+=items.length;
+    $('loadBar').style.width=(done/CHAPTERS.length*100)+'%';
+    $('loadMsg').textContent='লোড হচ্ছে… '+bn(done)+'/'+bn(CHAPTERS.length)+
+     ' অধ্যায় ('+bn(got)+'টি প্রশ্ন)';
+    return items;
+   });
+  });
+  return Promise.all(jobs).then(function(parts){
+   QUESTIONS=[];BY_CHAPTER={};
+   parts.forEach(function(items,i){
+    QUESTIONS=QUESTIONS.concat(items);
+    BY_CHAPTER[CHAPTERS[i].file]=items;
+   });
+   loaded=true;
+   $('loading').classList.add('hidden');
+   renderHome();show('home');
+  });
+ }).catch(function(err){
+  $('loadMsg').textContent='😢 প্রশ্ন লোড করা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করো।';
+  $('loadRetry').classList.remove('hidden');
+ });
+}
+$('loadRetry').onclick=loadData;
+
+var MODES=[
+ {id:'practice',emo:'🎯',name:'অনুশীলন',desc:'সঙ্গে সঙ্গে সঠিক উত্তর দেখবে'},
+ {id:'model',emo:'📝',name:'মডেল টেস্ট',desc:'১০০ MCQ • ৬০ মিনিট • ভুলে −০.২৫'},
+ {id:'flash',emo:'🧠',name:'মুখস্থ কার্ড',desc:'ফ্ল্যাশকার্ড উল্টে মুখস্থ করো'},
+ {id:'daily',emo:'📅',name:'দৈনিক চ্যালেঞ্জ',desc:'প্রতিদিন নতুন ২০ প্রশ্ন'}
+];
+var mode='practice',selChapter=null,count=0,
+    onlyWrong=false,onlyBookmark=false,chQuery='';
+
+function poolQuestions(){
+ if(onlyWrong)return QUESTIONS.filter(function(q){return prog.wrong[q.id];});
+ if(onlyBookmark)return QUESTIONS.filter(function(q){return prog.bookmarks[q.id];});
+ if(selChapter)return (BY_CHAPTER[selChapter]||[]).slice();
+ return QUESTIONS;
+}
+
+function renderHome(){
+ $('totalPill').textContent='❓ '+bn(QUESTIONS.length)+'টি MCQ';
+ $('chapterPill').textContent='📚 '+bn(CHAPTERS.length)+' অধ্যায়';
+ $('masteryPill').textContent='🎯 আয়ত্ত '+bn(masteryPct())+'%';
+ $('streakPill').textContent='🔥 ধারাবাহিক '+bn(studyStreak())+' দিন';
+ var mg=$('modeGrid');mg.innerHTML='';
+ MODES.forEach(function(m){
+  var b=document.createElement('button');
+  b.className='mode'+(mode===m.id?' on':'');
+  b.innerHTML='<span class="emo">'+m.emo+'</span><b>'+m.name+'</b><small>'+m.desc+'</small>';
+  b.onclick=function(){mode=m.id;beep(700,.07,'triangle');renderHome();};
+  mg.appendChild(b);
+ });
+ $('allChBtn').classList.toggle('on',!selChapter&&!onlyWrong&&!onlyBookmark);
+ var wrongN=Object.keys(prog.wrong).length,bmN=Object.keys(prog.bookmarks).length;
+ $('wrongBtn').classList.toggle('on',onlyWrong);
+ $('wrongBtn').textContent='❌ ভুলের খাতা ('+bn(wrongN)+')';
+ $('bookmarkBtn2').classList.toggle('on',onlyBookmark);
+ $('bookmarkBtn2').textContent='⭐ বুকমার্ক ('+bn(bmN)+')';
+ var cg=$('chGrid');cg.innerHTML='';
+ CHAPTERS.forEach(function(ch,i){
+  if(chQuery&&ch.name.toLowerCase().indexOf(chQuery.toLowerCase())<0)return;
+  var done=chapterMastered(ch.file);
+  var pct=ch.count?Math.round(done/ch.count*100):0;
+  var b=document.createElement('button');
+  b.className='chcard'+(selChapter===ch.file&&!onlyWrong&&!onlyBookmark?' on':'');
+  b.innerHTML='<span class="no">অধ্যায় '+bn(i+1)+'</span><span class="nm">'+esc(ch.name)+'</span>'+
+   '<span class="ct">'+bn(ch.count)+'টি MCQ • আয়ত্ত '+bn(pct)+'%</span>'+
+   '<span class="bar"><i style="width:'+pct+'%"></i></span>';
+  b.onclick=function(){selChapter=ch.file;onlyWrong=false;onlyBookmark=false;
+   beep(700,.07,'triangle');renderHome();};
+  cg.appendChild(b);
+ });
+ if(!CHAPTERS.length)
+  cg.innerHTML='<p class="msg" style="grid-column:1/-1">এখনো কোনো অধ্যায়ের প্রশ্ন যোগ হয়নি।</p>';
+ var cc=$('countChips');cc.innerHTML='';
+ [5,10,20,50,0].forEach(function(n){
+  var b=document.createElement('button');
+  b.className='chip'+(count===n?' on':'');b.textContent=n===0?'🌟 সবগুলো':bn(n)+'টি';
+  b.onclick=function(){count=n;renderHome();};
+  cc.appendChild(b);
+ });
+ var pool=poolQuestions();
+ if(!QUESTIONS.length)$('homeMsg').textContent='প্রশ্ন যোগ হলেই এখানে অনুশীলন শুরু করা যাবে।';
+ else if(onlyWrong&&!wrongN)$('homeMsg').textContent='ভুলের খাতা খালি — আগে অনুশীলন করো!';
+ else if(onlyBookmark&&!bmN)$('homeMsg').textContent='কোনো বুকমার্ক নেই — প্রশ্নের পাশে ☆ চাপ দিয়ে বুকমার্ক করো!';
+ else if(mode==='model')$('homeMsg').textContent=
+  '📝 মডেল টেস্ট (অনুশীলন প্যাটার্ন) — '+bn(Math.min(100,pool.length))+
+  ' MCQ • ৬০ মিনিট • ভুলে −০.২৫'+(selChapter?' • অধ্যায়: '+
+   (CHAPTERS.filter(function(c){return c.file===selChapter;})[0]||{}).name:' • সব অধ্যায় মিলিয়ে');
+ else if(mode==='daily')$('homeMsg').textContent='📅 দৈনিক চ্যালেঞ্জ — আজকের '+bn(Math.min(20,QUESTIONS.length))+'টি প্রশ্ন (সব অধ্যায় মিলিয়ে)';
+ else $('homeMsg').textContent='বাছাই করা প্রশ্ন: '+bn(pool.length)+'টি';
+ var canStart=loaded&&pool.length>0;
+ $('startBtn').disabled=!canStart;
+ $('startBtn').style.opacity=canStart?1:.5;
+}
+$('allChBtn').onclick=function(){selChapter=null;onlyWrong=false;onlyBookmark=false;renderHome();};
+$('wrongBtn').onclick=function(){onlyWrong=true;onlyBookmark=false;renderHome();};
+$('bookmarkBtn2').onclick=function(){onlyBookmark=true;onlyWrong=false;renderHome();};
+$('weakBtn').onclick=function(){
+ var weak=null,weakPct=2;
+ CHAPTERS.forEach(function(ch){
+  if(!ch.count)return;
+  var pct=chapterMastered(ch.file)/ch.count;
+  if(pct<weakPct){weakPct=pct;weak=ch;}
+ });
+ if(weak){selChapter=weak.file;onlyWrong=false;onlyBookmark=false;renderHome();
+  $('homeMsg').textContent='🎯 তোমার সবচেয়ে দুর্বল অধ্যায়: '+weak.name+
+   ' (আয়ত্ত '+bn(Math.round(weakPct*100))+'%) — এটা আগে শেষ করো!';}
+};
+$('chSearch').addEventListener('input',function(){
+ chQuery=this.value.trim();renderHome();
+ var inp=$('chSearch');inp.focus();inp.setSelectionRange(inp.value.length,inp.value.length);
+});
+
+function seededShuffle(a,seed){
+ a=a.slice();var s=seed;
+ function rnd(){s=(s*1664525+1013904223)%4294967296;return s/4294967296;}
+ for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}
+ return a;
+}
+var AC=null;
+function beep(f,d,type,delay){
+ try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();
+  var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+(delay||0);
+  o.type=type||'sine';o.frequency.value=f;
+  g.gain.setValueAtTime(.09,t);g.gain.exponentialRampToValueAtTime(.001,t+d);
+  o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d);}catch(e){}
+}
+function confetti(){
+ var colors=['#f5d67b','#2dd4bf','#a855f7','#22c55e','#38bdf8'];
+ for(var i=0;i<90;i++){
+  var d=document.createElement('div');d.className='confetti';
+  var sz=6+Math.random()*8;
+  d.style.width=sz+'px';d.style.height=sz*.6+'px';d.style.left=Math.random()*100+'vw';
+  d.style.background=colors[i%colors.length];
+  d.style.animationDuration=(2.4+Math.random()*2.2)+'s';
+  d.style.animationDelay=(Math.random()*.6)+'s';
+  document.body.appendChild(d);
+  (function(el){setTimeout(function(){el.remove();},5600);})(d);
+ }
+}
+function show(id){
+ ['home','quiz','flash','result'].forEach(function(s){$(s).classList.toggle('hidden',s!==id);});
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function tagsOf(q){
+ var t=[];
+ if(q.source_exam)t.push('📌 '+q.source_exam);
+ if(q.book_page!==''&&q.book_page!==null&&q.book_page!==undefined)
+  t.push('📖 বইয়ের পৃষ্ঠা '+bn(q.book_page));
+ return t.join('  •  ');
+}
+
+function acceptedOf(q){
+ return (q.accepted_answers&&q.accepted_answers.length)?q.accepted_answers:[q.answer];
+}
+function correctText(q){
+ return acceptedOf(q).map(function(k){return KEYS[k]+') '+q.options[k];}).join('  •  ');
+}
+
+/* ===== কুইজ ===== */
+var quiz=null;
+function startQuiz(customPool){
+ if(!loaded)return;
+ var qs;
+ if(customPool)qs=shuffle(customPool);
+ else if(mode==='model')qs=shuffle(poolQuestions()).slice(0,100);
+ else if(mode==='daily'){
+  var t=new Date();
+  var seed=t.getFullYear()*10000+(t.getMonth()+1)*100+t.getDate();
+  qs=seededShuffle(QUESTIONS,seed).slice(0,20);
+ }else{
+  var pool=poolQuestions();
+  qs=shuffle(pool).slice(0,count===0?pool.length:Math.min(count,pool.length));
+ }
+ if(!qs.length)return;
+ if(mode==='flash'&&!customPool)return startFlash(qs);
+ quiz={qs:qs,idx:0,right:0,wrong:0,streak:0,bestStreak:0,score:0,marks:0,
+  start:Date.now(),answered:false,results:[],custom:!!customPool,
+  timeLimit:mode==='model'&&!customPool?3600:0,timer:null,finished:false};
+ $('rightBox').classList.toggle('hidden',mode==='model'&&!customPool);
+ $('streakBox').classList.toggle('hidden',mode==='model'&&!customPool);
+ show('quiz');
+ clearInterval(quiz.timer);
+ quiz.timer=setInterval(tickTimer,500);tickTimer();
+ renderQuestion();
+}
+function tickTimer(){
+ if(!quiz||quiz.finished)return;
+ var elapsed=Math.floor((Date.now()-quiz.start)/1000);
+ if(quiz.timeLimit){
+  var left=quiz.timeLimit-elapsed;
+  if(left<=0){$('qTimer').textContent='⏱️ ০:০০';return finishQuiz();}
+  $('qTimer').textContent='⏱️ '+bn(Math.floor(left/60))+':'+bn(String(left%60).padStart(2,'0'));
+ }else{
+  $('qTimer').textContent='⏱️ '+bn(Math.floor(elapsed/60))+':'+bn(String(elapsed%60).padStart(2,'0'));
+ }
+}
+function renderQuestion(){
+ var q=quiz.qs[quiz.idx];
+ quiz.answered=false;
+ $('qCount').textContent=bn(quiz.idx+1)+'/'+bn(quiz.qs.length);
+ if(mode==='model'&&!quiz.custom)
+  $('scoreBox').textContent='✍️ উত্তর '+bn(quiz.results.length)+'/'+bn(quiz.qs.length);
+ else $('scoreBox').innerHTML='⭐ <span id="qScore">'+bn(quiz.score)+'</span>';
+ $('qRight').textContent=bn(quiz.right);
+ $('qStreak').textContent=bn(quiz.streak);
+ $('qBar').style.width=(quiz.idx/quiz.qs.length*100)+'%';
+ $('qTag').textContent=q.chapter;
+ var src=$('qSrc'),pg=$('qPage');
+ src.classList.toggle('hidden',!q.source_exam);
+ if(q.source_exam)src.textContent='📌 '+q.source_exam;
+ var hasPage=q.book_page!==''&&q.book_page!==null&&q.book_page!==undefined;
+ pg.classList.toggle('hidden',!hasPage);
+ if(hasPage)pg.textContent='📖 পৃষ্ঠা '+bn(q.book_page);
+ $('bookmarkBtn').textContent=prog.bookmarks[q.id]?'⭐ বুকমার্ক করা':'☆ বুকমার্ক';
+ $('qText').textContent=q.question;
+ $('feedback').textContent='';
+ $('explBox').className='explbox';$('explBox').innerHTML='';
+ $('nextBtn').classList.add('hidden');
+ var card=$('qCard');card.classList.remove('qcard');void card.offsetWidth;card.classList.add('qcard');
+ var box=$('qOpts');box.innerHTML='';
+ q.options.forEach(function(opt,i){
+  var b=document.createElement('button');
+  b.className='opt';
+  var key=document.createElement('span');key.className='key';key.textContent=KEYS[i]||bn(i+1);
+  var txt=document.createElement('span');txt.textContent=opt;
+  b.appendChild(key);b.appendChild(txt);
+  b.onclick=function(){answer(i,b);};
+  box.appendChild(b);
+ });
+}
+function answer(i,btn){
+ if(quiz.answered||quiz.finished)return;
+ quiz.answered=true;
+ var q=quiz.qs[quiz.idx],correct=acceptedOf(q).indexOf(i)>=0;
+ quiz.results.push({q:q,chosen:i,correct:correct});
+ if(correct){
+  quiz.right++;quiz.streak++;
+  quiz.bestStreak=Math.max(quiz.bestStreak,quiz.streak);
+  quiz.score+=10+(quiz.streak>=3?5:0);
+  prog.mastered[q.id]=1;delete prog.wrong[q.id];
+ }else{
+  quiz.wrong++;quiz.streak=0;
+  prog.wrong[q.id]=1;
+ }
+ saveProg();
+ if(mode==='model'&&!quiz.custom){
+  $('scoreBox').textContent='✍️ উত্তর '+bn(quiz.results.length)+'/'+bn(quiz.qs.length);
+  setTimeout(nextQuestion,260);
+  return;
+ }
+ var opts=$('qOpts').children;
+ for(var k=0;k<opts.length;k++){
+  opts[k].disabled=true;
+  if(acceptedOf(q).indexOf(k)>=0)opts[k].classList.add('right');
+  else if(k===i)opts[k].classList.add('wrong');
+ }
+ if(correct){
+  beep(880,.12);beep(1175,.16,'sine',.08);
+  $('feedback').innerHTML='🎉 সঠিক!'+(quiz.streak>=3?' 🔥 টানা '+bn(quiz.streak)+'টি!':'');
+  $('feedback').style.color='#4ade80';
+ }else{
+  beep(240,.22,'sawtooth');
+  $('feedback').innerHTML='❌ ভুল। সঠিক উত্তর: <b>'+esc(correctText(q))+'</b>';
+  $('feedback').style.color='#fca5a5';
+ }
+ var qs2=$('qScore');if(qs2)qs2.textContent=bn(quiz.score);
+ $('qRight').textContent=bn(quiz.right);
+ $('qStreak').textContent=bn(quiz.streak);
+ if(q.explanation){
+  $('explBox').innerHTML='<b>💡 ব্যাখ্যা:</b> '+esc(q.explanation);
+  $('explBox').classList.add('show');
+ }
+ $('nextBtn').classList.remove('hidden');
+ $('nextBtn').textContent=quiz.idx+1>=quiz.qs.length?'ফলাফল দেখো 🏆':'পরের প্রশ্ন ➜';
+}
+function nextQuestion(){
+ if(quiz.finished)return;
+ quiz.idx++;
+ if(quiz.idx>=quiz.qs.length)finishQuiz();
+ else renderQuestion();
+}
+$('nextBtn').onclick=nextQuestion;
+$('bookmarkBtn').onclick=function(){
+ var q=quiz.qs[quiz.idx];
+ if(prog.bookmarks[q.id])delete prog.bookmarks[q.id];
+ else prog.bookmarks[q.id]=1;
+ saveProg();beep(990,.1);
+ this.textContent=prog.bookmarks[q.id]?'⭐ বুকমার্ক করা':'☆ বুকমার্ক';
+};
+$('quitBtn').onclick=function(){if(quiz)quiz.finished=true;
+ clearInterval(quiz&&quiz.timer);renderHome();show('home');};
+document.addEventListener('keydown',function(e){
+ if($('quiz').classList.contains('hidden')||!quiz)return;
+ var n=parseInt(e.key,10);
+ if(n>=1&&n<=8&&!quiz.answered){
+  var btn=$('qOpts').children[n-1];
+  if(btn)answer(n-1,btn);
+ }
+ if(e.key==='Enter'&&quiz.answered&&!(mode==='model'&&!quiz.custom))nextQuestion();
+});
+function finishQuiz(){
+ if(quiz.finished)return;
+ quiz.finished=true;
+ clearInterval(quiz.timer);
+ var isModel=mode==='model'&&!quiz.custom,unans=0;
+ if(isModel){
+  var seen={};
+  quiz.results.forEach(function(r){seen[r.q.id]=1;});
+  quiz.qs.forEach(function(q){
+   if(!seen[q.id]){quiz.results.push({q:q,chosen:-1,correct:false});
+    prog.wrong[q.id]=1;unans++;}
+  });
+  if(unans)saveProg();
+ }
+ var total=quiz.qs.length;
+ quiz.marks=quiz.right-(isModel?0.25*quiz.wrong:0);
+ var pct=total?Math.round(Math.max(0,isModel?quiz.marks:quiz.right)/total*100):0;
+ var secs=Math.floor((Date.now()-quiz.start)/1000);
+ $('resRing').textContent=bn(pct)+'%';
+ $('resRing').style.background='conic-gradient(#f5d67b '+(pct*3.6)+'deg, rgba(255,255,255,.13) 0deg)';
+ $('resRing').style.boxShadow='inset 0 0 0 14px #0a2e2b';
+ $('resTitle').textContent=pct>=90?'🏆 অসাধারণ! ইংরেজি ব্যাকরণে তুমি সেরা পথে':
+  pct>=75?'🎉 খুব ভালো! আরেকটু হলেই সেরা':
+  pct>=50?'💪 ভালো হচ্ছে, অনুশীলন চালিয়ে যাও':'📚 হাল ছেড়ো না — মুখস্থ কার্ডে পড়ো';
+ $('resRight').textContent=bn(quiz.right);
+ $('resWrong').textContent=bn(quiz.wrong);
+ $('resTime').textContent=bn(Math.floor(secs/60))+':'+bn(String(secs%60).padStart(2,'0'));
+ if(isModel){
+  $('resMsg').innerHTML='📝 প্রাপ্ত নম্বর: <b>'+bnDec(quiz.marks)+'/'+bn(total)+
+   '</b> (অনুশীলন প্যাটার্ন, ভুলে −০.২৫ কাটা হয়েছে)'+
+   (unans?' • উত্তর দাওনি '+bn(unans)+'টি':'')+
+   '<br>🎯 মোট আয়ত্ত এখন '+bn(masteryPct())+'% ('+bn(masteredCount())+'/'+bn(QUESTIONS.length)+')';
+ }else{
+  $('resMsg').innerHTML='⭐ স্কোর '+bn(quiz.score)+' • 🔥 সেরা টানা সঠিক '+bn(quiz.bestStreak)+
+   '<br>🎯 মোট আয়ত্ত এখন '+bn(masteryPct())+'% ('+bn(masteredCount())+'/'+bn(QUESTIONS.length)+')';
+ }
+ var wrongs=quiz.results.filter(function(r){return !r.correct;});
+ var rb=$('reviewBox');rb.innerHTML='';
+ if(wrongs.length){
+  rb.innerHTML='<h3 style="margin:8px 0 10px;font-family:\'Baloo Da 2\',sans-serif">❌ ভুলগুলো দেখে নাও ('+bn(wrongs.length)+'টি)</h3>';
+  wrongs.forEach(function(r){
+   var d=document.createElement('div');d.className='revitem';
+   d.innerHTML='<b>'+esc(r.q.question)+'</b><br>'+
+    (r.chosen>=0?
+     '<span class="no">তোমার উত্তর: '+KEYS[r.chosen]+') '+esc(r.q.options[r.chosen])+'</span>':
+     '<span class="no">তুমি উত্তর দাওনি</span>')+
+    '<br><span class="ok">সঠিক: '+esc(correctText(r.q))+'</span>'+
+    (r.q.explanation?'<br><span style="color:#7dd3fc">💡 '+esc(r.q.explanation)+'</span>':'')+
+    '<br><small>'+esc(r.q.chapter)+(tagsOf(r.q)?' • '+esc(tagsOf(r.q)):'')+'</small>';
+   rb.appendChild(d);
+  });
+ }
+ $('retryWrongBtn').classList.toggle('hidden',!wrongs.length);
+ $('retryWrongBtn').onclick=function(){
+  mode='practice';
+  startQuiz(wrongs.map(function(r){return r.q;}));
+ };
+ show('result');
+ if(pct>=70)confetti();
+ beep(784,.2,'triangle');beep(1047,.26,'triangle',.12);
+}
+$('againBtn').onclick=function(){startQuiz();};
+$('shareBtn').onclick=function(){
+ var total=quiz.qs.length,isModel=mode==='model'&&!quiz.custom;
+ var text=isModel?
+  '🔤 Master English মডেল টেস্টে (অনুশীলন প্যাটার্ন) আমি '+bnDec(quiz.marks)+'/'+bn(total)+
+  ' পেয়েছি! 🎯 মোট আয়ত্ত '+bn(masteryPct())+'%':
+  '🔤 Master English কুইজে আমি '+bn(quiz.right)+'/'+bn(total)+' ('+
+  bn(total?Math.round(quiz.right/total*100):0)+'%) পেয়েছি! 🎯 মোট আয়ত্ত '+bn(masteryPct())+'%';
+ if(navigator.share)navigator.share({title:'Master English কুইজ',text:text}).catch(function(){});
+ else if(navigator.clipboard)navigator.clipboard.writeText(text).then(function(){
+  $('shareBtn').textContent='✅ কপি হয়েছে — বন্ধুদের পাঠাও!';
+ });
+};
+$('resHomeBtn').onclick=function(){renderHome();show('home');};
+
+/* ===== মুখস্থ ফ্ল্যাশকার্ড ===== */
+var flash=null;
+function startFlash(qs){
+ flash={qs:qs.slice(),idx:0,know:0,again:0,flipped:false};
+ show('flash');renderFlash();
+}
+function renderFlash(){
+ if(flash.idx>=flash.qs.length){
+  $('fCount').textContent='শেষ';
+  $('fKnow').textContent=bn(flash.know);
+  $('fAgain').textContent=bn(flash.again);
+  $('fBar').style.width='100%';
+  $('fQ').textContent='🎉 এই রাউন্ড শেষ! জানি '+bn(flash.know)+'টি, আবার দেখতে হবে '+bn(flash.again)+'টি।';
+  $('fTag').textContent='মুখস্থ কার্ড';
+  $('fSrc').textContent='';
+  $('flashCard').classList.remove('flipped');
+  confetti();return;
+ }
+ var q=flash.qs[flash.idx];
+ flash.flipped=false;
+ $('flashCard').classList.remove('flipped');
+ $('fCount').textContent=bn(flash.idx+1)+'/'+bn(flash.qs.length);
+ $('fKnow').textContent=bn(flash.know);
+ $('fAgain').textContent=bn(flash.again);
+ $('fBar').style.width=(flash.idx/flash.qs.length*100)+'%';
+ $('fTag').textContent=q.chapter;
+ $('fSrc').textContent=tagsOf(q);
+ $('fQ').textContent=q.question;
+ $('fA').textContent=correctText(q);
+ $('fOpts').textContent=q.options.map(function(o,i){return KEYS[i]+') '+o;}).join('  •  ');
+ $('fExpl').textContent=q.explanation?'💡 '+q.explanation:'';
+}
+$('flashCard').onclick=function(){
+ flash.flipped=!flash.flipped;
+ $('flashCard').classList.toggle('flipped',flash.flipped);
+ beep(660,.08,'triangle');
+};
+$('fKnowBtn').onclick=function(){
+ if(flash.idx>=flash.qs.length)return;
+ var q=flash.qs[flash.idx];
+ prog.mastered[q.id]=1;delete prog.wrong[q.id];saveProg();
+ flash.know++;flash.idx++;beep(880,.12);renderFlash();
+};
+$('fAgainBtn').onclick=function(){
+ if(flash.idx>=flash.qs.length)return;
+ var q=flash.qs[flash.idx];
+ prog.wrong[q.id]=1;saveProg();
+ flash.again++;
+ flash.qs.push(q);
+ flash.idx++;beep(330,.14,'triangle');renderFlash();
+};
+$('fQuitBtn').onclick=function(){renderHome();show('home');};
+$('startBtn').onclick=function(){startQuiz();};
+$('masteryPill').textContent='🎯 আয়ত্ত '+bn(masteryPct())+'%';
+$('streakPill').textContent='🔥 ধারাবাহিক '+bn(studyStreak())+' দিন';
+loadData();
+})();
+</script>
+<div id="installBar" style="display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:99;
+ background:linear-gradient(135deg,#0d9488,#7c3aed);color:#fff;border-radius:16px;padding:13px 15px;
+ box-shadow:0 12px 32px rgba(0,0,0,.45);align-items:center;gap:10px;font-family:inherit">
+ <div style="flex:1;font-weight:700;line-height:1.45">📱 অ্যাপ হিসেবে ইনস্টল করো<br><small style="font-weight:400;opacity:.9">অফলাইনেও খেলা যাবে</small></div>
+ <button id="installBtn" style="border:0;background:#fbbf24;color:#3b0764;font-weight:800;border-radius:11px;padding:10px 15px;cursor:pointer;font-family:inherit">ইনস্টল</button>
+ <button id="installClose" style="border:0;background:transparent;color:#fff;font-size:19px;cursor:pointer">✕</button>
+</div>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
+(function(){
+ var deferred=null,bar=document.getElementById('installBar');
+ var snooze=+localStorage.getItem('masterEnglishInstallSnooze')||0;
+ window.addEventListener('beforeinstallprompt',function(e){
+  e.preventDefault();deferred=e;
+  if(Date.now()>snooze)bar.style.display='flex';
+ });
+ document.getElementById('installBtn').onclick=function(){
+  if(!deferred)return;deferred.prompt();
+  deferred.userChoice.then(function(){bar.style.display='none';deferred=null;});
+ };
+ document.getElementById('installClose').onclick=function(){
+  bar.style.display='none';
+  localStorage.setItem('masterEnglishInstallSnooze',Date.now()+7*24*3600*1000);
+ };
+})();
+</script>
+</body></html>
