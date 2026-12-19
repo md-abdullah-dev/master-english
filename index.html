@@ -383,7 +383,7 @@ function renderHome(){
  if(!CHAPTERS.length)
   cg.innerHTML='<p class="msg" style="grid-column:1/-1">এখনো কোনো অধ্যায়ের প্রশ্ন যোগ হয়নি।</p>';
  var cc=$('countChips');cc.innerHTML='';
- [5,10,20,50,0].forEach(function(n){
+ [5,10,15,20,25,30,50,100,200,0].forEach(function(n){
   var b=document.createElement('button');
   b.className='chip'+(count===n?' on':'');b.textContent=n===0?'🌟 সবগুলো':bn(n)+'টি';
   b.onclick=function(){count=n;renderHome();};
